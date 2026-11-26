@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import PageMeta from "@/components/PageMeta";
 import Hero from "@/components/Hero";
 import WhoIsThisFor from "@/components/WhoIsThisFor";
 import HowItWorks from "@/components/HowItWorks";
@@ -26,6 +27,14 @@ const Index = () => {
 
   return (
     <div className="min-h-screen pb-20 md:pb-0">
+      {/* The home page was the only sitemap URL with no canonical, so Google saw
+          hellowebby.com/ and www.hellowebby.com/ as two identical pages with no
+          instruction. Title, description and og:* match index.html exactly. */}
+      <PageMeta
+        title="hellowebby | Small Business Websites from €49/month"
+        description="Professional websites for Irish small businesses from €49/month. See it free before you pay. Unlimited updates. Cancel anytime after your first 30 days."
+        path="/"
+      />
       <Navigation />
       <Hero />
       <HowItWorks />
