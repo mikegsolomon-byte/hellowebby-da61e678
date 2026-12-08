@@ -7,6 +7,7 @@ import WhoIsThisFor from "@/components/WhoIsThisFor";
 import HowItWorks from "@/components/HowItWorks";
 import Pricing from "@/components/Pricing";
 import RecentWork from "@/components/RecentWork";
+import Reviews from "@/components/Reviews";
 import WhatYouGet from "@/components/WhatYouGet";
 import FAQ from "@/components/FAQ";
 import NewsletterCTA from "@/components/NewsletterCTA";
@@ -42,6 +43,7 @@ const Index = () => {
       <WhatYouGet />
       <Pricing />
       <RecentWork />
+      <Reviews />
       <FAQ />
       <NewsletterCTA />
       <Footer />
