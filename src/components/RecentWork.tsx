@@ -19,12 +19,12 @@ const works = [
     thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Finvoicepal.net?w=1200",
   },
   {
-    label: "Public-safety app",
-    category: "Public Safety",
-    outcome: "A live map app that helps people find the nearest defibrillator and call for help in an emergency.",
-    url: "https://emcall.ie",
-    image: "/recent-work/emcall.png",
-    thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Femcall.ie?w=1200",
+    label: "Art therapy practice",
+    category: "Therapy",
+    outcome: "A calm, welcoming site for a Carlow art therapist, explaining her services and making it easy to get in touch.",
+    url: "https://hopeheartarttherapy.ie",
+    image: "/recent-work/hopeful-heart.png",
+    thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fhopeheartarttherapy.ie?w=1200",
   },
 ];
 

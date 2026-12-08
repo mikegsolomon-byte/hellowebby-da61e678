@@ -38,8 +38,7 @@ const groups: FaqGroup[] = [
             <a href="#recent-work" className="underline underline-offset-4 font-semibold hover:text-accent-ink transition-colors">
               see our recent work
             </a>{" "}
-            further up this page, including Smart Defibs (medical equipment) and Emcall (a public-safety app for
-            finding the nearest defibrillator). We've also written up how we approach sites for{" "}
+            further up this page, including Smart Defibs (medical equipment) and Hopeful Heart Art Therapy (an art therapy practice in Carlow). We've also written up how we approach sites for{" "}
             <Link to="/industries/therapists-and-clinics" className="underline underline-offset-4 font-semibold hover:text-accent-ink transition-colors">
               therapists and clinics
             </Link>
