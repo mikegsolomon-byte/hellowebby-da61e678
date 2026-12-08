@@ -2,6 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      // Send visitors on duplicate addresses to the main www address. Other hosts (previews, localhost) are untouched.
+      (function () {
+        var h = window.location.hostname;
+        var p = window.location.pathname;
+        if ((h === "hellowebby.lovable.app" || h === "hellowebby.com") && p !== "/login" && p.indexOf("/.lovable/") !== 0) {
+          window.location.replace("https://www.hellowebby.com" + p + window.location.search + window.location.hash);
+        }
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <title>hellowebby | Small Business Websites from €49/month</title>

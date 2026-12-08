@@ -2,62 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.hellowebby.com/</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-26</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.hellowebby.com/industries</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.hellowebby.com/industries/plumbers</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.hellowebby.com/industries/salons-and-barbers</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.hellowebby.com/industries/cafes-and-restaurants</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.hellowebby.com/industries/electricians</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.hellowebby.com/industries/builders-and-tradespeople</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.hellowebby.com/industries/accountants-and-solicitors</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.hellowebby.com/industries/therapists-and-clinics</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.hellowebby.com/industries/retail-and-boutiques</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.hellowebby.com/privacy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.hellowebby.com/terms</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
 </urlset>

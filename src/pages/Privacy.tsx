@@ -9,6 +9,7 @@ const Privacy = () => {
         title="Privacy Policy | hellowebby"
         description="How hellowebby collects, stores and protects your personal data."
         path="/privacy"
+        noindex="follow"
       />
       <Navigation />
       <main className="relative px-4 pt-32 pb-16 overflow-hidden">

@@ -6,7 +6,8 @@ interface PageMetaProps {
   title: string;
   description: string;
   path: string;
-  noindex?: boolean;
+  /** true = keep out of search and do not follow links; "follow" = keep out of search but still follow links. */
+  noindex?: boolean | "follow";
 }
 
 const PageMeta = ({ title, description, path, noindex }: PageMetaProps) => {
@@ -19,7 +20,9 @@ const PageMeta = ({ title, description, path, noindex }: PageMetaProps) => {
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
-      {noindex ? <meta name="robots" content="noindex,nofollow" /> : null}
+      {noindex ? (
+        <meta name="robots" content={noindex === "follow" ? "noindex, follow" : "noindex,nofollow"} />
+      ) : null}
     </Helmet>
   );
 };

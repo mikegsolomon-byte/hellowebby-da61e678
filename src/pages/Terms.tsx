@@ -10,6 +10,7 @@ const Terms = () => {
         title="Terms and Conditions | hellowebby"
         description="The terms that apply to hellowebby website subscriptions, billing and cancellations."
         path="/terms"
+        noindex="follow"
       />
       <Navigation />
       <main className="relative px-4 pt-32 pb-16 overflow-hidden">
