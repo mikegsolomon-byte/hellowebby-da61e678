@@ -22,9 +22,9 @@ const works = [
     label: "Art therapy practice",
     category: "Therapy",
     outcome: "A calm, welcoming site for a Carlow art therapist, explaining her services and making it easy to get in touch.",
-    url: "https://hopeheartarttherapy.ie",
+    url: "https://hopefulheartarttherapy.ie",
     image: "/recent-work/hopeful-heart.png",
-    thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fhopeheartarttherapy.ie?w=1200",
+    thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fhopefulheartarttherapy.ie?w=1200",
   },
 ];
 
