@@ -32,7 +32,7 @@ const Hero = () => {
           <Stars className="w-4 h-4" />
           <span>5.0 on Google Reviews</span>
         </a>
-        <h1 className="text-[48px] md:text-6xl lg:text-7xl font-extrabold leading-[1.05] mb-6">
+        <h1 className="hero-headline text-[48px] md:text-6xl lg:text-7xl font-extrabold leading-[1.05] mb-6">
           High-performing websites built to grow your business.{" "}
           <span className="gradient-text">From €49/month.</span>
         </h1>

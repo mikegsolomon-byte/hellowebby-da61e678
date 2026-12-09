@@ -159,6 +159,10 @@ All colors MUST be HSL.
     letter-spacing: -0.03em;
   }
 
+  h1.hero-headline {
+    font-family: 'Libre Franklin', 'Inter', sans-serif;
+  }
+
   html {
     scroll-behavior: smooth;
   }
