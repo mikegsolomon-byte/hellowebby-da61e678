@@ -1,6 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { useReveal } from "@/hooks/useReveal";
+import emcallPreview from "@/assets/emcall-website-preview.png.asset.json";
 
 const works = [
   {
@@ -36,7 +37,7 @@ const works = [
     category: "Public safety",
     outcome: "A public-safety app that helps people find their nearest defibrillator.",
     url: "https://emcall.ie",
-    image: "/recent-work/emcall.png",
+    image: emcallPreview.url,
     thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Femcall.ie?w=1200",
   },
 ];
