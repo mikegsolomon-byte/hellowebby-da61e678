@@ -1,8 +1,10 @@
+import { ArrowUpRight } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { useReveal } from "@/hooks/useReveal";
 
 const works = [
   {
+    name: "Smart Defibs",
     label: "Medical equipment · Subscription",
     category: "Medical",
     outcome: "Subscription defibrillator service with plans, training and an online product catalogue.",
@@ -11,6 +13,7 @@ const works = [
     thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.smartdefibs.com?w=1200",
   },
   {
+    name: "Invoice Pal",
     label: "SaaS · Invoicing",
     category: "SaaS",
     outcome: "A voice-to-invoice app that turns a spoken job description into a professional invoice in seconds.",
@@ -19,6 +22,7 @@ const works = [
     thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Finvoicepal.net?w=1200",
   },
   {
+    name: "Hopeful Heart",
     label: "Art therapy practice",
     category: "Therapy",
     outcome: "A calm, welcoming site for a Carlow art therapist, explaining her services and making it easy to get in touch.",
@@ -26,68 +30,72 @@ const works = [
     image: "/recent-work/hopeful-heart.png",
     thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fhopefulheartarttherapy.ie?w=1200",
   },
+  {
+    name: "Emcall",
+    label: "Public safety · Defibrillator finder",
+    category: "Public safety",
+    outcome: "A public-safety app that helps people find their nearest defibrillator.",
+    url: "https://emcall.ie",
+    image: "/recent-work/emcall.png",
+    thumb: "https://s.wordpress.com/mshots/v1/https%3A%2F%2Femcall.ie?w=1200",
+  },
 ];
 
 const RecentWork = () => {
   const reveal = useReveal();
   return (
-    <section id="recent-work" className="relative px-4 section-light overflow-hidden py-16 md:py-28">
-      <div className="glow-orb bg-primary/20 w-[450px] h-[450px] top-1/3 right-0 animate-float-slow" />
-      <div className="container relative mx-auto max-w-7xl">
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 md:mb-20 gap-8">
-          <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 border border-border bg-primary text-primary-foreground font-bold text-xs uppercase tracking-widest mb-6 elev-1">
-              <span className="w-2 h-2 bg-foreground rounded-full animate-pulse" />
-              Our Portfolio
-            </div>
-            <h2 className="text-5xl md:text-7xl font-extrabold text-foreground leading-[0.9] tracking-tighter">
-              Websites <span className="gradient-text">we build</span>
-            </h2>
+    <section id="recent-work" aria-labelledby="recent-work-heading" className="relative px-4 section-light overflow-hidden py-12 md:py-16">
+      <div className="container mx-auto max-w-7xl">
+        <div className="mb-8 md:mb-10">
+          <div className="inline-flex items-center gap-2 rounded-full px-3 py-1.5 border border-primary/30 bg-primary/15 text-foreground font-semibold text-xs uppercase tracking-widest mb-4">
+            <span className="w-1.5 h-1.5 bg-primary rounded-full" />
+            Our Portfolio
           </div>
+          <h2 id="recent-work-heading" className="text-4xl md:text-5xl font-extrabold text-foreground leading-tight tracking-tighter">
+            Websites <span className="gradient-text">we build</span>
+          </h2>
         </div>
 
-        <div ref={reveal.ref} className={`grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 ${reveal.className}`}>
-          {works.map((work, index) => (
+        <div ref={reveal.ref} className={`grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5 ${reveal.className}`}>
+          {works.map((work) => (
             <a
-              key={index}
+              key={work.url}
               href={work.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group block focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-2xl"
+              aria-label={`Visit ${work.name} website (opens in a new tab)`}
+              className="group block w-full max-w-sm mx-auto sm:max-w-none focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 rounded-2xl"
             >
-              <Card className="relative bg-card/30 backdrop-blur-xl border-4 border-foreground rounded-2xl p-3 elev-2 transition-all duration-300 group-hover:-translate-x-1.5 group-hover:-translate-y-1.5 group-hover:elev-2 h-full overflow-hidden">
-                <div className="aspect-[4/3] bg-muted border border-border overflow-hidden relative mb-6">
-                  <img
-                    src={work.image}
-                    data-stage="local"
-                    alt={`${work.label} — website we built`}
-                    loading="lazy"
-                    onError={(e) => {
-                      const el = e.currentTarget as HTMLImageElement;
-                      if (el.dataset.stage === "local") { el.dataset.stage = "thumb"; el.src = work.thumb; }
-                      else if (el.dataset.stage === "thumb") { el.dataset.stage = "placeholder"; el.src = "/placeholder.svg"; }
-                    }}
-                    className="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 scale-105 group-hover:scale-100"
-                  />
-                  <div className="absolute top-3 right-3 bg-foreground text-primary font-bold text-xs uppercase px-3 py-1 border border-border">
-                    {work.category}
+              <Card className="flex flex-col bg-card border border-border rounded-2xl h-full overflow-hidden shadow-sm transition-all duration-300 group-hover:border-primary/60 group-hover:shadow-lg motion-safe:group-hover:-translate-y-1">
+                <div className="bg-muted/60 p-3 pb-0">
+                  <div className="flex items-center gap-1.5 h-6 px-2.5 rounded-t-lg border border-border border-b-0 bg-card" aria-hidden="true">
+                    <span className="w-1.5 h-1.5 rounded-full bg-muted-foreground/40" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-muted-foreground/25" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-muted-foreground/15" />
+                  </div>
+                  <div className="aspect-[4/3] bg-muted border border-border rounded-b-lg overflow-hidden">
+                    <img
+                      src={work.image}
+                      data-stage="local"
+                      alt={`${work.label} — website we built`}
+                      loading="lazy"
+                      onError={(e) => {
+                        const el = e.currentTarget;
+                        if (el.dataset.stage === "local") { el.dataset.stage = "thumb"; el.src = work.thumb; }
+                        else if (el.dataset.stage === "thumb") { el.dataset.stage = "placeholder"; el.src = "/placeholder.svg"; }
+                      }}
+                      className="w-full h-full object-contain object-top transition-transform duration-500 motion-safe:group-hover:scale-[1.02]"
+                    />
                   </div>
                 </div>
-                <CardContent className="px-4 pb-4 pt-0">
-                  <h3 className="text-2xl font-bold mb-3 text-foreground tracking-tight">{work.label}</h3>
-                  <p className="text-muted-foreground text-sm mb-8 leading-relaxed font-medium">{work.outcome}</p>
-                  <div className="flex items-center justify-between">
-                    <div className="flex gap-2">
-                      <div className="w-8 h-8 rounded-full border border-border bg-primary" />
-                      <div className="w-8 h-8 rounded-full border border-border bg-card" />
-                    </div>
-                    <span className="flex items-center gap-2 font-bold text-foreground uppercase text-sm group/btn">
-                      Visit site
-                      <span className="inline-block p-1 border border-border group-hover:bg-primary transition-colors">
-                        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                        </svg>
-                      </span>
+                <CardContent className="flex flex-col flex-1 p-5">
+                  <span className="text-[10px] uppercase tracking-widest font-semibold text-muted-foreground mb-2">{work.category}</span>
+                  <h3 className="text-xl font-bold mb-2 text-foreground tracking-tight">{work.name}</h3>
+                  <p className="text-muted-foreground text-sm mb-5 leading-relaxed">{work.outcome}</p>
+                  <div className="flex items-center justify-between mt-auto pt-3 border-t border-border">
+                    <span className="font-semibold text-foreground text-sm">Visit site</span>
+                    <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary/15 text-foreground group-hover:bg-primary transition-colors">
+                      <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                     </span>
                   </div>
                 </CardContent>
