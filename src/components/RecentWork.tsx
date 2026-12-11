@@ -53,7 +53,7 @@ const RecentWork = () => {
             Our Portfolio
           </div>
           <h2 id="recent-work-heading" className="text-4xl md:text-5xl font-extrabold text-foreground leading-tight tracking-tighter">
-            Websites <span className="gradient-text">we build</span>
+            Websites <span className="gradient-text">we've built</span>
           </h2>
         </div>
 
